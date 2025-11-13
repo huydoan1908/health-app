@@ -1,0 +1,65 @@
+.report-header {
+  margin-bottom: 24px;
+  background: linear-gradient(135deg, #50a7c2 0%, #b7f8db 100%);
+  border-color: transparent;
+  border-radius: 12px;
+}
+
+.report-header :global(.ant-card-head) {
+  border-bottom: none;
+}
+
+.report-title {
+  color: white;
+  margin: 0;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.report-subtitle {
+  color: rgba(255, 255, 255, 0.85);
+  margin-top: 8px;
+  font-size: 16px;
+}
+
+.report-card {
+  margin-bottom: 24px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.report-card :global(.ant-card-head) {
+  background: #fafafa;
+  border-radius: 8px 8px 0 0;
+}
+
+.summary-text {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #333;
+  margin: 0;
+}
+
+.nutrition-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background: #fafafa;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .health-report {
+    padding: 12px;
+  }
+
+  .report-title {
+    font-size: 24px;
+  }
+
+  .report-subtitle {
+    font-size: 14px;
+  }
+}
